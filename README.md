@@ -4,6 +4,8 @@
 
 A C++20 library that layers polymorphic resource inheritance and locale-change events on top of ICU's `ResourceBundle` API.
 
+Documentation is at [javai18n.dev](https://javai18n.dev/libraries/icui18n/).
+
 ## Features
 
 - **Polymorphic bundle chains** — each class in a hierarchy loads its own ICU resource bundle; key lookup walks from the most-derived class to the hierarchy root, with ICU handling locale fallback (`en_US → en → root`) within each bundle automatically.
